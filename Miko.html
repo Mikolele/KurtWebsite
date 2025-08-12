@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Philippines Tourist Spots</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e'); /* Replace with your preferred background */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      color: white;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.6);
+      min-height: 100vh;
+      padding: 40px 20px 80px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      text-align: center;
+      padding: 10px;
+      font-size: 1.1em;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background-color: rgba(0, 0, 0, 0.7);
+      position: relative;
+      color: #ccc;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>Top Tourist Spots in the Philippines</h1>
+    <div class="gallery">
+      <div class="card">
+        <img src="C:\Users\My Pc\Desktop\Website 2/Chocolate.jpg">
+        <h3>Chocolate Hills, Bohol</h3>
+      </div>
+      <div class="card">
+        <img src="C:\Users\My Pc\Desktop\Website 2/mayon.jpg">
+        <h3>Mayon Volcano, Albay</h3>
+      </div>
+      <div class="card">
+        <img src="C:\Users\My Pc\Desktop\Website 2/elnido.jpg">
+        <h3>El Nido, Palawan</h3>
+      </div>
+      <div class="card">
+        <img src="C:\Users\My Pc\Desktop\Website 2/boracay.jpg">
+        <h3>Boracay Island</h3>
+      </div>
+      <div class="card">
+        <img src="C:\Users\My Pc\Desktop\Website 2/banaue.jpg">
+        <h3>Banaue Rice Terraces</h3>
+      </div>
+      <div class="card">
+        <img src="C:\Users\My Pc\Desktop\Website 2/underground.jpg">
+        <h3>Underground River, Palawan</h3>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    &copy; Kurt Edward Dagatan
+  </div>
+</body>
+</html>
